@@ -51,3 +51,4 @@ section{background:rgba(88,28,135,.28);border:1px solid rgba(216,180,254,.28);bo
 h3{color:#e9d5ff}
 section p{color:#f3e8ff}
 @media(max-width:760px){.hero{display:block;padding:45px 20px}.card{width:auto;margin-top:28px}nav a{font-size:12px}section{margin:22px 12px;padding:38px 18px}}
+.hero{background:rgba(88,28,135,.28)!important;border:1px solid rgba(216,180,254,.28)!important;border-radius:28px!important;margin:28px 18px!important;box-shadow:0 20px 50px rgba(0,0,0,.35)!important}
