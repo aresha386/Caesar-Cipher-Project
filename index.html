@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Caesar Cipher | Information Security Project</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="logo">CAESAR.</div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#encrypt">Encrypt / Decrypt</a>
+    <a href="#how">How It Works</a>
+    <a href="#attacks">Attacks</a>
+    <a href="#counter">Countermeasures</a>
+    <a href="#apps">Applications</a>
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <div>
+    <p class="tag">INFORMATION SECURITY PROJECT</p>
+    <h1>Caesar Cipher<br><span>Encryption System</span></h1>
+    <p>Explore the working principles of the Caesar Cipher. Understand encryption, decryption, security limitations and cryptanalysis techniques.</p>
+    <a href="#encrypt" class="btn">Explore Cipher →</a>
+  </div>
+  <div class="card">
+    <div class="lock">🔐</div>
+    <h3>Caesar Cipher</h3>
+    <p>Monoalphabetic Substitution Cipher</p>
+    <div class="demo">HELLO WORLD</div>
+    <p>↓ ENCRYPTED ↓</p>
+    <div class="demo">KHOOR ZRUOG</div>
+  </div>
+</section>
+
+<section id="encrypt">
+  <h2>Encryption & Decryption Tool</h2>
+  <p>Enter your message and shift key below.</p>
+  <label>Enter Your Message</label>
+  <textarea id="text" placeholder="Write your message here..."></textarea>
+  <label>Shift Key (0-25): <span id="keyVal">3</span></label>
+  <input type="range" id="key" min="0" max="25" value="3">
+  <div class="buttons">
+    <button onclick="encrypt()">Encrypt</button>
+    <button onclick="decrypt()">Decrypt</button>
+    <button onclick="bruteForce()">Brute Force</button>
+    <button onclick="clearAll()">Clear</button>
+    <button onclick="copyResult()">Copy Result</button>
+  </div>
+  <label>Result</label>
+  <div id="result">Your result will appear here...</div>
+</section>
+
+<section id="how">
+  <h2>How Caesar Cipher Works</h2>
+  <p>Caesar Cipher is a monoalphabetic substitution cipher. Each letter is shifted by a fixed number of positions in the alphabet.</p>
+  <h3>Encryption Formula</h3><p>C = (P + K) mod 26</p>
+  <h3>Decryption Formula</h3><p>P = (C - K + 26) mod 26</p>
+  <h3>Working Example</h3>
+  <p>Plaintext: HELLO<br>Shift Key: 3<br>Ciphertext: KHOOR</p>
+</section>
+
+<section id="attacks">
+  <h2>Attacks and Security Weaknesses</h2>
+  <h3>1. Brute Force Attack</h3><p>Only 25 possible keys exist. An attacker can try all keys and find the original message.</p>
+  <h3>2. Frequency Analysis</h3><p>The letter E appears most in English. This pattern helps identify the shift key.</p>
+  <h3>3. Known-Plaintext Attack</h3><p>If attacker knows one plaintext and ciphertext pair, the key can be calculated.</p>
+</section>
+
+<section id="counter">
+  <h2>Countermeasures</h2>
+  <h3>Use Polyalphabetic Cipher</h3><p>Use Vigenere Cipher where shift changes for every letter.</p>
+  <h3>Use Modern Encryption</h3><p>Caesar is not suitable for sensitive data. Modern algorithms such as AES provide much stronger security.</p>
+  <h3>Protect Secret Key</h3><p>Secret keys should be kept private and should not be shared.</p>
+</section>
+
+<section id="apps">
+  <h2>Real-Life Applications</h2>
+  <h3>Historical Communication</h3><p>Julius Caesar used it to protect military messages.</p>
+  <h3>Cryptography Education</h3><p>It is used to teach classical encryption to students.</p>
+  <h3>Puzzles and Games</h3><p>ROT13 is used on internet to hide spoilers.</p>
+  <p class="footer">Caesar Cipher | Information Security Project<br>Educational Project<br>Made by Aresha</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
